@@ -135,7 +135,7 @@ brain-tumor-classification-ml/
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/brain-tumor-classification-ml.git
+git clone [https://github.com/](https://github.com/)omarzandag/brain-tumor-classification-ml.git
 cd brain-tumor-classification-ml
 ```
 
@@ -216,4 +216,4 @@ Move or link the `yes/` and `no/` folders into `data/raw/`.
 ## 👤 Author
 
 * **Omar Zandag** — Master IDIA (Semester 1)
-* **GitHub:** [@<your-username>](https://github.com/<your-username>)
+* **GitHub:** [@omarzandag](https://github.com/omarzandag)
